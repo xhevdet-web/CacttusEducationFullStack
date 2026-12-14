@@ -1,0 +1,78 @@
+* {
+    box-sizing: border-box
+}
+
+body {
+    margin: 0;
+    font: 16px/1.6 system-ui, sans-serif;
+    background: #fffdf8;
+    color: #17212b
+}
+
+.lesson {
+    max-width: 900px;
+    margin: auto;
+    padding: 50px 20px
+}
+
+.lesson>a:first-child {
+    color: #1d6658;
+    font-weight: 700
+}
+
+.eyebrow {
+    color: #1d6658;
+    font-weight: 800;
+    letter-spacing: .13em;
+    text-transform: uppercase;
+    font-size: .78rem
+}
+
+.lesson h1 {
+    font-size: clamp(2.5rem, 7vw, 4.5rem);
+    line-height: 1.05
+}
+
+.lead {
+    color: #617080;
+    font-size: 1.15rem
+}
+
+.next {
+    display: inline-flex;
+    margin-top: 24px;
+    padding: 12px 20px;
+    border-radius: 999px;
+    color: #fff;
+    background: #1d6658;
+    text-decoration: none;
+    font-weight: 700
+}
+
+.product {
+    max-width: 430px;
+    padding: 30px;
+    margin: 35px 0;
+    border-radius: 20px;
+    background: #fff;
+    box-shadow: 0 14px 40px #19352b18
+}
+
+.product-art {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 150px;
+    margin-bottom: 25px;
+    border-radius: 14px;
+    color: #fff;
+    background: linear-gradient(135deg, #1d6658, #ef9f4c);
+    font-size: 2rem;
+    font-weight: 900
+}
+
+.product-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between
+}

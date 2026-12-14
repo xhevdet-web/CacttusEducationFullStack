@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Exercise 11 | Interactive Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="lesson"><a href="../index.html">← All exercises</a>
+        <p class="eyebrow">Exercise 11</p>
+        <h1>Interactive portfolio</h1>
+        <p class="lead">Enter a progress number for each skill and reveal the bars with JavaScript.</p>
+        <section class="portfolio">
+            <p class="eyebrow">Your portfolio · Frontend developer</p>
+            <h2>Show what you can do.</h2>
+            <p class="instruction">Enter a percentage from 1 to 100 for every skill.</p>
+            <div class="skill-inputs">
+                <div class="input-row"><label for="percent-one"><span>01</span>HTML</label><input id="percent-one"
+                        type="number" min="1" max="100" placeholder="95"></div>
+                <div class="input-row"><label for="percent-two"><span>02</span>CSS</label><input id="percent-two"
+                        type="number" min="1" max="100" placeholder="80"></div>
+                <div class="input-row"><label for="percent-three"><span>03</span>JavaScript</label><input
+                        id="percent-three" type="number" min="1" max="100" placeholder="65"></div>
+            </div><button id="skills-button" class="button" type="button">Reveal my skills</button>
+            <div class="skills-output" aria-live="polite">
+                <h3>Skills preview</h3>
+                <div class="skill">
+                    <div><span>HTML</span><strong id="skill-one-value">0%</strong></div>
+                    <div class="track"><span id="skill-one-bar"></span></div>
+                </div>
+                <div class="skill">
+                    <div><span>CSS</span><strong id="skill-two-value">0%</strong></div>
+                    <div class="track"><span id="skill-two-bar"></span></div>
+                </div>
+                <div class="skill">
+                    <div><span>JavaScript</span><strong id="skill-three-value">0%</strong></div>
+                    <div class="track"><span id="skill-three-bar"></span></div>
+                </div>
+            </div>
+        </section>
+        <section class="explain">
+            <h2>JavaScript idea</h2>
+            <p>JavaScript reads each number input by its <code>id</code>, validates the values, then updates the
+                percentage text and progress-bar width.</p>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>

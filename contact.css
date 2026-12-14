@@ -1,0 +1,47 @@
+@import url('style.css');
+
+.contact-layout {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    align-items: flex-start
+}
+
+.contact-layout>div,
+.contact-form {
+    flex: 1 1 360px
+}
+
+.contact-form {
+    padding: 28px;
+    border-radius: 20px;
+    background: var(--cream)
+}
+
+label {
+    display: block;
+    margin: 0 0 6px;
+    font-weight: 700
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px 14px;
+    margin: 0 0 16px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    font: inherit
+}
+
+textarea {
+    min-height: 130px;
+    resize: vertical
+}
+
+.contact-form .button {
+    border: 0;
+    cursor: pointer;
+    font: inherit;
+    font-weight: 700
+}
